@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "title": "VULCA 2.0 项目图像文件全面统计报告",
+    "generated_date": "2025-11-23",
+    "project_root": "/mnt/i/VULCA 2.0/VULCA2.0_Project",
+    "database_version": "v6.1",
+    "database_records": 5134,
+    "image_coverage_rate": "86.2%"
+  },
+  "summary": {
+    "total_files": 11460,
+    "total_size_bytes": 151364924881,
+    "total_size_gb": 140.97,
+    "total_size_mb": 144352.84,
+    "average_file_size_mb": 12.73,
+    "formats_count": 3,
+    "cultures_count": 9,
+    "directories_count": 8
+  },
+  "by_format": {
+    "jpg": {
+      "count": 8890,
+      "percentage": 77.6,
+      "size_gb": 45.71,
+      "size_mb": 46793.18,
+      "average_size_kb": 5391.81,
+      "use_case": "Network preview and web display"
+    },
+    "tif": {
+      "count": 2092,
+      "percentage": 18.3,
+      "size_gb": 88.54,
+      "size_mb": 90681.28,
+      "average_size_kb": 44379.97,
+      "use_case": "High-fidelity scanning and academic research"
+    },
+    "png": {
+      "count": 478,
+      "percentage": 4.2,
+      "size_gb": 6.72,
+      "size_mb": 6881.85,
+      "average_size_kb": 14730.67,
+      "use_case": "Catalog and metadata images"
+    }
+  },
+  "by_directory": {
+    "data": {
+      "count": 11268,
+      "percentage": 98.3,
+      "size_gb": 140.18,
+      "size_mb": 143545.96,
+      "description": "Main data directory containing all cultural artworks"
+    },
+    "temp_batch31_images": {
+      "count": 30,
+      "percentage": 0.3,
+      "size_gb": 0.1,
+      "size_mb": 99.14
+    },
+    "temp_batch57_images": {
+      "count": 30,
+      "percentage": 0.3,
+      "size_gb": 0.09,
+      "size_mb": 91.59
+    },
+    "temp_westernagent3": {
+      "count": 20,
+      "percentage": 0.2,
+      "size_gb": 0.06,
+      "size_mb": 60.76
+    },
+    "multimodal_db": {
+      "count": 10,
+      "percentage": 0.1,
+      "size_gb": 0.05,
+      "size_mb": 53.13
+    },
+    "temp_indian_images": {
+      "count": 30,
+      "percentage": 0.3,
+      "size_gb": 0.02,
+      "size_mb": 17.83
+    },
+    "temp": {
+      "count": 20,
+      "percentage": 0.2,
+      "size_gb": 0.0,
+      "size_mb": 4.01
+    },
+    "backup": {
+      "count": 7,
+      "percentage": 0.1,
+      "size_gb": 0.0,
+      "size_mb": 1.16
+    }
+  },
+  "data_subdirectories": {
+    "META DATA": {
+      "count": 6532,
+      "percentage": 57.9,
+      "size_gb": 140.18,
+      "description": "Core art collection database with multiple cultural traditions"
+    },
+    "Japanese_Ukiyo-e": {
+      "count": 4293,
+      "percentage": 38.1,
+      "description": "Japanese woodblock prints and related artworks"
+    },
+    "western_art": {
+      "count": 629,
+      "percentage": 5.6
+    },
+    "korean_art": {
+      "count": 270,
+      "percentage": 2.4
+    },
+    "chinese_art": {
+      "count": 451,
+      "percentage": 4.0
+    },
+    "other": {
+      "count": 93,
+      "percentage": 0.8
+    }
+  },
+  "by_culture": {
+    "Western Art": {
+      "files": 4340,
+      "percentage": 38.5,
+      "size_gb": 26.88,
+      "average_size_mb": 6.34,
+      "main_sources": [
+        "European Oil Paintings",
+        "Hermitage Museum"
+      ]
+    },
+    "Japanese Art": {
+      "files": 2184,
+      "percentage": 19.4,
+      "size_gb": 38.1,
+      "average_size_mb": 17.87,
+      "main_sources": [
+        "Ukiyo-e",
+        "Buddhist statues",
+        "Woodblock prints"
+      ]
+    },
+    "Chinese Art": {
+      "files": 451,
+      "percentage": 4.0,
+      "size_gb": 5.22,
+      "average_size_mb": 11.84,
+      "main_sources": [
+        "Temple murals",
+        "Landscape paintings"
+      ]
+    },
+    "Indian Art": {
+      "files": 330,
+      "percentage": 2.9,
+      "size_gb": 4.34,
+      "average_size_mb": 13.46,
+      "main_sources": [
+        "National Museum collections",
+        "Temple paintings"
+      ]
+    },
+    "Hermitage/Western Museum": {
+      "files": 392,
+      "percentage": 3.5,
+      "size_gb": 27.03,
+      "average_size_mb": 70.61,
+      "note": "High-fidelity TIF scans"
+    },
+    "Korean Art": {
+      "files": 270,
+      "percentage": 2.4,
+      "size_gb": 0.05,
+      "average_size_mb": 0.17,
+      "note": "May include web thumbnails"
+    },
+    "Islamic/Persian Art": {
+      "files": 220,
+      "percentage": 2.0,
+      "size_gb": 0.57,
+      "average_size_mb": 2.68
+    },
+    "Buddhist/Sacred Art": {
+      "files": 66,
+      "percentage": 0.6,
+      "size_gb": 5.38,
+      "average_size_mb": 83.49,
+      "note": "High-fidelity TIF scans"
+    },
+    "Unclassified/Other": {
+      "files": 3015,
+      "percentage": 26.8,
+      "size_gb": 32.61,
+      "average_size_mb": 11.07
+    }
+  },
+  "meta_data_collections": {
+    "European Oil Paintings": {
+      "count": 3711,
+      "size_gb": 25.53,
+      "average_size_mb": 6.96,
+      "percentage_of_meta": 56.9
+    },
+    "Unclassified": {
+      "count": 872,
+      "size_gb": 7.63,
+      "average_size_mb": 8.94,
+      "note": "Needs organization"
+    },
+    "Experimental Database": {
+      "count": 636,
+      "size_gb": 6.61,
+      "average_size_mb": 10.64
+    },
+    "Temple Murals (Northwest China)": {
+      "count": 395,
+      "size_gb": 5.18,
+      "average_size_mb": 13.41
+    },
+    "Hermitage Museum": {
+      "count": 392,
+      "size_gb": 27.03,
+      "average_size_mb": 70.61,
+      "format": "High-fidelity TIF"
+    },
+    "Indian National Museum": {
+      "count": 291,
+      "size_gb": 4.31,
+      "average_size_mb": 15.24
+    },
+    "Japanese Buddhist Statues": {
+      "count": 118,
+      "size_gb": 26.2,
+      "average_size_mb": 232.8,
+      "format": "High-fidelity TIF"
+    },
+    "American Museum Collections": {
+      "count": 65,
+      "size_gb": 5.38,
+      "average_size_mb": 86.77,
+      "format": "High-fidelity TIF"
+    },
+    "Other": {
+      "count": 52,
+      "size_gb": 32.71,
+      "average_size_mb": 628.08
+    }
+  },
+  "key_findings": {
+    "storage_composition": {
+      "jpg_percentage": 77.6,
+      "jpg_disk_percentage": 32.4,
+      "tif_percentage": 18.3,
+      "tif_disk_percentage": 62.8,
+      "png_percentage": 4.2,
+      "png_disk_percentage": 4.8,
+      "note": "TIF files use 62.8% of disk space despite being only 18.3% of files"
+    },
+    "cultural_representation": [
+      "Western art has the highest representation (38.5%)",
+      "Japanese art second (19.4%), but more in dispersed folders",
+      "Chinese art relatively small (4%)",
+      "Hermitage collection is a major high-quality resource (3.5%)",
+      "Korean art appears underrepresented in high-quality formats"
+    ],
+    "data_quality": [
+      "European paintings and Hermitage each >25GB, indicating rich content",
+      "High-fidelity TIF format (18.3%) for academic research",
+      "Korean art may lack high-resolution images (avg 0.17MB)"
+    ],
+    "organization_issues": [
+      "META DATA directory is 57.9% of total, too concentrated",
+      "872 unclassified images need organization",
+      "Japanese artwork scattered across multiple directories",
+      "Lack of unified naming conventions"
+    ],
+    "database_matching": {
+      "database_records": 5134,
+      "image_coverage_percentage": 86.2,
+      "actual_image_files": 11460,
+      "average_images_per_record": 2.23,
+      "interpretation": "Many records contain multiple related images or variants"
+    }
+  },
+  "optimization_recommendations": {
+    "priority_1_hq_tif_management": {
+      "size_gb": 88.54,
+      "actions": [
+        "Separate to high-performance storage device",
+        "Establish complete backup (optical/tape/cloud)",
+        "Create index and preview system",
+        "Implement access control and usage tracking"
+      ]
+    },
+    "priority_2_jpg_network_version": {
+      "size_gb": 45.71,
+      "actions": [
+        "Standardize as VLM evaluation input format",
+        "Establish caching policy for parallel processing",
+        "Consider CDN distribution for faster access",
+        "Create comprehensive metadata index"
+      ]
+    },
+    "priority_3_data_organization": {
+      "actions": [
+        "Organize 872 unclassified images",
+        "Unify naming conventions in META DATA",
+        "Establish cross-cultural indexing and tagging system",
+        "Delete duplicate or obsolete temporary files"
+      ]
+    }
+  },
+  "performance_benchmarks": {
+    "vlm_evaluation_estimate": {
+      "database_records": 5134,
+      "vlm_models": 6,
+      "total_evaluations": 30804,
+      "processing_time_single_model_hours": "4-6",
+      "processing_time_parallel_all_models_hours": "12-15",
+      "estimated_total_api_cost_usd": "150-250"
+    }
+  }
+}
